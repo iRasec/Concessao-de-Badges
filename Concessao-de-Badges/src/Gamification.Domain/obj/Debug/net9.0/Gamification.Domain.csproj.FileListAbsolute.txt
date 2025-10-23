@@ -1,0 +1,11 @@
+c:\Users\luanc\OneDrive\Área de Trabalho\Concessao-de-Badges\src\Gamification.Domain\bin\Debug\net9.0\Gamification.Domain.deps.json
+c:\Users\luanc\OneDrive\Área de Trabalho\Concessao-de-Badges\src\Gamification.Domain\bin\Debug\net9.0\Gamification.Domain.dll
+c:\Users\luanc\OneDrive\Área de Trabalho\Concessao-de-Badges\src\Gamification.Domain\bin\Debug\net9.0\Gamification.Domain.pdb
+c:\Users\luanc\OneDrive\Área de Trabalho\Concessao-de-Badges\src\Gamification.Domain\obj\Debug\net9.0\Gamification.Domain.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\luanc\OneDrive\Área de Trabalho\Concessao-de-Badges\src\Gamification.Domain\obj\Debug\net9.0\Gamification.Domain.AssemblyInfoInputs.cache
+c:\Users\luanc\OneDrive\Área de Trabalho\Concessao-de-Badges\src\Gamification.Domain\obj\Debug\net9.0\Gamification.Domain.AssemblyInfo.cs
+c:\Users\luanc\OneDrive\Área de Trabalho\Concessao-de-Badges\src\Gamification.Domain\obj\Debug\net9.0\Gamification.Domain.csproj.CoreCompileInputs.cache
+c:\Users\luanc\OneDrive\Área de Trabalho\Concessao-de-Badges\src\Gamification.Domain\obj\Debug\net9.0\Gamification.Domain.dll
+c:\Users\luanc\OneDrive\Área de Trabalho\Concessao-de-Badges\src\Gamification.Domain\obj\Debug\net9.0\refint\Gamification.Domain.dll
+c:\Users\luanc\OneDrive\Área de Trabalho\Concessao-de-Badges\src\Gamification.Domain\obj\Debug\net9.0\Gamification.Domain.pdb
+c:\Users\luanc\OneDrive\Área de Trabalho\Concessao-de-Badges\src\Gamification.Domain\obj\Debug\net9.0\ref\Gamification.Domain.dll
